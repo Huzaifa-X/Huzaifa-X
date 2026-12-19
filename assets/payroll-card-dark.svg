@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="380" viewBox="0 0 480 380" role="img" aria-label="04 Payroll Automation. Generates, validates and sends salary slips for 800+ employees across three facilities, with a human review dashboard and an audit trail. Result: 90% LESS MONTHLY TIME.">
+<defs><clipPath id="c"><rect x="1" y="1" width="478" height="378" rx="14"/></clipPath></defs>
+<style>
+  text { font-family: Geist, 'Geist Variable', Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #FBF5E9; }
+  .no, .tag, .rl { font-family: 'Geist Mono', 'Geist Mono Variable', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 10.5px; letter-spacing: 1.4px; fill: #a8a293; }
+  .title { font-size: 19px; font-weight: 600; letter-spacing: -.4px; }
+  .body { font-size: 13.5px; fill: #a8a293; }
+  .res { font-size: 15px; font-weight: 700; fill: #72E07F; }
+  .C2 { animation: hover 3.2s ease-in-out infinite; } @keyframes hover { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+</style>
+<g clip-path="url(#c)">
+  <rect width="480" height="380" fill="#1d1d1b"/>
+  <rect width="480" height="170" fill="#22221f"/>
+  <line x1="0" y1="170" x2="480" y2="170" stroke="rgba(251,245,233,.14)"/>
+  <g class="C5"><polygon class="sd" points="164.0,117 240.0,155 240.0,163 164.0,125" fill="#43413b"/><polygon class="sd" points="240.0,155 316.0,117 316.0,125 240.0,163" fill="#43413b"/><polygon class="tp" points="164.0,117 240.0,79 316.0,117 240.0,155" fill="#55534c"/></g><g class="C4"><polygon class="sd" points="164.0,102 240.0,140 240.0,148 164.0,110" fill="#2a2926" stroke="#FBF5E9" stroke-width="0.9" stroke-linejoin="round"/><polygon class="sd" points="240.0,140 316.0,102 316.0,110 240.0,148" fill="#2a2926" stroke="#FBF5E9" stroke-width="0.9" stroke-linejoin="round"/><polygon class="tp" points="164.0,102 240.0,64 316.0,102 240.0,140" fill="#3a3934" stroke="#FBF5E9" stroke-width="0.9" stroke-linejoin="round"/></g><g class="C3"><polygon class="sd" points="164.0,87 240.0,125 240.0,133 164.0,95" fill="#43413b"/><polygon class="sd" points="240.0,125 316.0,87 316.0,95 240.0,133" fill="#43413b"/><polygon class="tp" points="164.0,87 240.0,49 316.0,87 240.0,125" fill="#55534c"/></g><g class="C2"><polygon class="sd" points="164.0,72 240.0,110 240.0,118 164.0,80" fill="#4fbf5d" stroke="#FBF5E9" stroke-width="0.9" stroke-linejoin="round"/><polygon class="sd" points="240.0,110 316.0,72 316.0,80 240.0,118" fill="#4fbf5d" stroke="#FBF5E9" stroke-width="0.9" stroke-linejoin="round"/><polygon class="tp" points="164.0,72 240.0,34 316.0,72 240.0,110" fill="#72E07F" stroke="#FBF5E9" stroke-width="0.9" stroke-linejoin="round"/></g><g class="C1"><polygon class="sd" points="164.0,57 240.0,95 240.0,103 164.0,65" fill="#43413b"/><polygon class="sd" points="240.0,95 316.0,57 316.0,65 240.0,103" fill="#43413b"/><polygon class="tp" points="164.0,57 240.0,19 316.0,57 240.0,95" fill="#55534c"/></g><g class="C0"><polygon class="sd" points="164.0,42 240.0,80 240.0,88 164.0,50" fill="#2a2926" stroke="#FBF5E9" stroke-width="0.9" stroke-linejoin="round"/><polygon class="sd" points="240.0,80 316.0,42 316.0,50 240.0,88" fill="#2a2926" stroke="#FBF5E9" stroke-width="0.9" stroke-linejoin="round"/><polygon class="tp" points="164.0,42 240.0,4 316.0,42 240.0,80" fill="#3a3934" stroke="#FBF5E9" stroke-width="0.9" stroke-linejoin="round"/></g>
+</g>
+<rect x="1" y="1" width="478" height="378" rx="14" fill="none" stroke="rgba(251,245,233,.14)"/>
+<text x="22" y="200" class="no">04</text>
+<text x="458" y="200" text-anchor="end" class="tag">LANGCHAIN</text>
+<text x="22" y="230" class="title">Payroll Automation</text>
+<text x="22" y="257" class="body">Generates, validates and sends salary slips for</text>
+<text x="22" y="276" class="body">800+ employees across three facilities, with a</text>
+<text x="22" y="295" class="body">human review dashboard and an audit trail.</text>
+<text x="22" y="340" class="res">90%<tspan class="rl" dx="8">LESS MONTHLY TIME</tspan></text>
+</svg>
