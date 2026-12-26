@@ -1,20 +1,11 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/hero-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/hero-light.svg" alt="Huzaifa Tahir. I engineer AI agents that hold up in production. 3+ years in production AI, 5 companies, 50+ shipped projects, 90% payroll time cut." width="100%" />
-</picture>
+<img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/banner.webp" alt="Huzaifa Tahir. I engineer AI agents that hold up in production. Open to full-time AI Engineer roles. 4 years of experience, 50+ shipped projects." width="100%" />
 
 <p>
   <a href="https://huzaifatahir.com/HUZAIFA_Tahir.pdf">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/btn-cv-dark.svg" />
-      <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/btn-cv-light.svg" alt="Download CV" height="46" />
-    </picture>
+    <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/btn-cv.webp" alt="Download CV" height="46" />
   </a>
   <a href="https://calendly.com/huzaifatahir7524/new-meeting">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/btn-intro-dark.svg" />
-      <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/btn-intro-light.svg" alt="Book a 20-min intro" height="46" />
-    </picture>
+    <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/btn-intro.webp" alt="Book a 20-min intro" height="46" />
   </a>
   &nbsp;&nbsp;<a href="https://huzaifatahir.com/work"><b>View projects →</b></a>
 </p>
@@ -37,42 +28,21 @@ I'm currently Lead AI Engineer at SyntaxBrain, and I've shipped 50+ projects for
 
 These days I spend most of my time on phone agents. A phone call forgives nothing: the agent has to hear the caller, work out what they want, call real tools to get it done and talk back before a pause starts to feel like a dropped line. Anything involving money or safety gets a guardrail and a spoken confirmation first.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/voice-flow-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/voice-flow-light.svg" alt="How a call flows: caller, Twilio, speech-to-text, LLM with tools and guardrails, text-to-speech, and the answer goes back to the caller." width="100%" />
-</picture>
+<img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/voice-flow.webp" alt="How a call flows: caller, Twilio, speech-to-text, LLM with tools and guardrails, text-to-speech, and the answer goes back to the caller." width="100%" />
 
 <br/>
 
 ## Selected work
 
-Production systems I designed and built. Each project lights up the layer of the agent stack it lives in. Client work is private, so details stay at a high level.
+Production systems I designed and built. Client work is private, so details stay at a high level.
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/voice-agent-card-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/voice-agent-card-light.svg" alt="01 Phone and email AI agent" width="49%" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/legal-rag-card-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/legal-rag-card-light.svg" alt="02 Legal RAG for a UK law firm" width="49%" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/sales-agent-card-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/sales-agent-card-light.svg" alt="03 Deep research sales agent" width="49%" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/payroll-card-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/payroll-card-light.svg" alt="04 Payroll automation" width="49%" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/bmaster-card-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/bmaster-card-light.svg" alt="05 B-Master, Switzerland" width="49%" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/cowinai-card-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/cowinai-card-light.svg" alt="06 Cowinai" width="49%" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/card-voice-agent.webp" alt="01 Phone and email AI agent" width="49%" />
+  <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/card-legal-rag.webp" alt="02 Legal RAG for a UK law firm" width="49%" />
+  <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/card-sales-agent.webp" alt="03 Deep research sales agent" width="49%" />
+  <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/card-payroll.webp" alt="04 Payroll automation" width="49%" />
+  <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/card-bmaster.webp" alt="05 B-Master, Switzerland" width="49%" />
+  <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/card-cowinai.webp" alt="06 Cowinai" width="49%" />
 </p>
 
 <details>
@@ -131,10 +101,7 @@ Live audio streams into Deepgram's streaming speech-to-text. When a question end
 
 ## The stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/stack-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/stack-light.svg" alt="My stack by layer. Voice: Twilio, Deepgram, Whisper. Agents: LangGraph, CrewAI, LangChain. Tools: MCP servers, FastAPI, Playwright. Retrieval: Pinecone, pgvector, ChromaDB, FAISS. Models: OpenAI, Claude, Llama 3.1, Groq, Qwen. Evals: RAGAS, LLM-as-a-judge, LangSmith, MLflow. Backend and cloud: Python, FastAPI, Django, PostgreSQL, Redis, AWS, Docker." width="100%" />
-</picture>
+<img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/stack.webp" alt="My stack by layer. Voice: Twilio, Deepgram, Whisper. Agents: LangGraph, CrewAI, LangChain. Tools: MCP servers, FastAPI, Playwright. Retrieval: Pinecone, pgvector, ChromaDB, FAISS. Models: OpenAI, Claude, Llama 3.1, Groq, Qwen. Evals: RAGAS, LLM-as-a-judge, LangSmith, MLflow. Backend and cloud: Python, FastAPI, Django, PostgreSQL, Redis, AWS, Docker." width="100%" />
 
 <br/>
 
@@ -181,10 +148,7 @@ Open to full-time AI Engineer roles, on-site, hybrid or remote, and ready to rel
 
 <p>
   <a href="https://calendly.com/huzaifatahir7524/new-meeting">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/btn-intro-dark.svg" />
-      <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/btn-intro-light.svg" alt="Book a 20-min intro" height="46" />
-    </picture>
+    <img src="https://raw.githubusercontent.com/Huzaifa-X/Huzaifa-X/main/assets/btn-intro.webp" alt="Book a 20-min intro" height="46" />
   </a>
   &nbsp;&nbsp;or email <a href="mailto:huzaifatahir7524@gmail.com">huzaifatahir7524@gmail.com</a>
 </p>
